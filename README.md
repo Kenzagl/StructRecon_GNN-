@@ -4,7 +4,11 @@
 
 [View Notebook on GitHub](https://github.com/Kenzagl/StructRecon_GNN-/blob/main/StructRecon_GNN.ipynb)
 
+## Scientific Paper
 
+The scientific article describing the StructRecon-GNN architecture, experimental methodology, ablation study and comparative results is available on Overleaf.
+
+[Read the Scientific Paper on Overleaf](https://www.overleaf.com/project/6b1ee53bbd79bd8daa8838da/share#b1fce11604b7136bb9d36a3000a37e52e408e4f1c709208c)
 ## 12. Structure du dépôt
 L'organisation du projet est conçue pour séparer les données, les configurations, les historiques d'entraînement, les résultats et les visualisations.
 
