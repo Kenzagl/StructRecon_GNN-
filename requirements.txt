@@ -1,0 +1,24 @@
+# Core Deep Learning & Graph Neural Networks
+torch>=2.0.0
+torchvision>=0.15.0
+torch-geometric>=2.4.0
+
+# Numerical Computing, Data Analysis & Statistics
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+
+# Medical Imaging, Computer Vision & Image Metrics
+nibabel>=5.0.0
+scikit-image>=0.20.0
+pillow>=9.5.0
+opencv-python>=4.7.0
+
+# Visualization & Notebook Display
+matplotlib>=3.7.0
+seaborn>=0.12.0
+ipython>=8.0.0
+
+# Configuration, Serialization, Progress & Utilities
+pyyaml>=6.0
+tqdm>=4.65.0
