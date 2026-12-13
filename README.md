@@ -221,7 +221,7 @@ La configuration expérimentale prévoit :
 | Discriminateur | Conditional PatchGAN |
 | Fonction adversariale | LSGAN |
 | Facteurs d'accélération | R = 4 et R = 8 |
-| Itérations prévues | 8000 |
+| Itérations prévues | 4500 |
 | Graines aléatoires | 0 et 1 |
 | Optimisation | Adam |
 
