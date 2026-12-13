@@ -1,0 +1,60 @@
+project_name: StructRecon-GNN
+num_subjects: 578
+
+dataset:
+  name: IXI
+  contrast: T2
+  image_size: 256
+  bit_depth: 8
+  split_level: subject
+  split:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+    seed: 42
+
+architecture:
+  generator: residual_unet
+  bottleneck_grid: [16, 16]
+  graph_sage_layers: 2
+  neighbors: 8
+  discriminator: conditional_patchgan
+  gan_loss: lsgan
+
+undersampling:
+  mask_type: cartesian
+  acceleration_factors: [4, 8]
+  center_frac: 0.08
+  unseen_mask_seeds: [101, 202]
+
+training:
+  iterations: 4500
+  checkpoint_interval: 250
+  batch_size: 8
+  lr: 0.0002
+  optimizer: adam
+  seeds: [0, 1]
+  loss_weights:
+    l1: 100.0
+    ssim: 10.0
+    kspace: 100.0
+  monitor_metrics: [val_psnr, val_ssim, loss_G, loss_D]
+
+evaluation:
+  metrics:
+    - psnr
+    - ssim
+    - nmse
+    - kspace_error
+    - Dice_proxy_intensite_Otsu
+  dice_metric_name: Dice_proxy_intensite_Otsu
+  multiotsu:
+    classes: 3
+  statistics:
+    paired_by_subject: true
+    paired_contrasts:
+      - [B, A]
+      - [C, D]
+    bootstrap_samples: 1000
+    confidence_interval: 0.95
+    non_parametric_test: wilcoxon
