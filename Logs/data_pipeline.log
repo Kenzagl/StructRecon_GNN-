@@ -1,0 +1,10 @@
+2026-12-10 18:48:26,051 [INFO] Device utilisé : cuda:0 | PyTorch : 2.11.0+cu130
+2026-12-10 18:48:35,128 [INFO] Configuration enregistrée.
+2026-12-10 18:48:40,605 [INFO] [CACHE ABSENT] Préparation initiale du dataset IXI-T2.
+2026-12-10 18:48:40,607 [INFO] Téléchargement de IXI-T2 depuis http://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T2.tar vers /kaggle/working/StructRecon-GNN/dataset/raw/IXI-T2.tar...
+2026-12-10 18:51:36,285 [INFO] Téléchargement terminé : 3.85 Go
+2026-12-10 18:51:36,287 [INFO] Extraction de IXI-T2.tar...
+2026-12-10 18:51:39,764 [INFO] Archive IXI-T2.tar supprimée pour libérer de l'espace disque.
+2026-12-10 18:53:09,402 [INFO] Dataset prêt : total=578, train=405, val=87, test=86, shape=(256, 256)
+2026-12-10 18:53:09,408 [INFO] [CACHE CRÉÉ] Dataset préparé enregistré dans /kaggle/working/StructRecon-GNN/dataset.
+2026-12-10 18:55:16,910 [INFO] Erreur max FFT -> IFFT : 3.58e-07

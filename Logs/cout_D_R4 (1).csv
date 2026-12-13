@@ -1,0 +1,2 @@
+model,R,seed,iters,train_time_sec,peak_gpu_mem_mb
+D,4,0,4500,2016.7135219573975,2103.40185546875
